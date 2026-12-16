@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - CM Kamal Yojna</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+</head>
+<body>
+  <div class="topbar"><span class="ticker">🔐 Admin Dashboard - CM Kamal Yojna</span></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand"><a href="index.html"><img src="assets/logo.png" alt="Logo" style="height:40px;"></a></div>
+      <div style="flex:1;"></div>
+      <nav class="nav-links"><a href="index.html">← होम</a></nav>
+    </div>
+  </header>
+
+  <div id="loginSection" class="login-box">
+    <h2>Admin Login</h2>
+    <div class="form-row"><label>Username</label><input id="admUser" type="text" placeholder="raj gautam"></div>
+    <div class="form-row"><label>Password</label><input id="admPass" type="password" placeholder="1234"></div>
+    <button class="btn btn-primary" style="width:100%;" onclick="doLogin()">Login</button>
+    <p id="loginErr" style="color:#DC2626;margin-top:8px;text-align:center;font-size:13px;"></p>
+  </div>
+
+  <div id="adminSection" class="admin-wrap" style="display:none;">
+    <div class="admin-card">
+      <h2 id="formTitle">नया ब्लॉग जोड़ें</h2>
+      <input type="hidden" id="editId">
+      <div class="form-row"><label>शीर्षक (Title)</label><input id="fTitle" type="text"></div>
+      <div class="form-row"><label>कैटेगरी (Category)</label>
+        <select id="fCat">
+          <option>पात्रता</option>
+          <option>दस्तावेज़</option>
+          <option>आवेदन प्रक्रिया</option>
+          <option>ताज़ा अपडेट</option>
+          <option>FAQ</option>
+        </select>
+      </div>
+      <div class="form-row"><label>थंबनेल इमेज URL</label><input id="fImg" type="text" placeholder="assets/..."></div>
+      <div class="form-row"><label>सारांश (Summary)</label><input id="fSummary" type="text"></div>
+      <div class="form-row"><label>पढ़ने का समय</label><input id="fRead" type="text" value="4 मिनट"></div>
+      <div class="form-row"><label>कंटेंट (HTML)</label><textarea id="fContent"></textarea></div>
+      <div style="display:flex;gap:8px;">
+        <button class="btn btn-primary" onclick="saveBlog()">सेव करें</button>
+        <button class="btn btn-ghost" onclick="resetForm()">रीसेट</button>
+        <button class="btn btn-secondary" onclick="downloadJSON()">blogs.json डाउनलोड</button>
+      </div>
+    </div>
+
+    <div class="admin-card">
+      <h2>मौजूदा ब्लॉग्स</h2>
+      <ul class="admin-list" id="adminList"></ul>
+    </div>
+  </div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>

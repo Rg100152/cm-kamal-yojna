@@ -1,0 +1,12 @@
+<svg width="220" height="54" viewBox="0 0 220 54" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Emblem Background -->
+  <rect x="2" y="4" width="46" height="46" rx="12" fill="#0F2942"/>
+  <!-- Stylized Lotus Petals -->
+  <path d="M25 12C25 12 31 20 31 27C31 32 25 36 25 36C25 36 19 32 19 27C19 20 25 12 25 12Z" fill="#FF6B00"/>
+  <path d="M16 18C16 18 21 24 21 30C21 34 17 36 17 36C17 36 11 33 11 27C11 22 16 18 16 18Z" fill="#FFA047"/>
+  <path d="M34 18C34 18 29 24 29 30C29 34 33 36 33 36C33 36 39 33 39 27C39 22 34 18 34 18Z" fill="#FFA047"/>
+  <path d="M12 37C17 40 33 40 38 37" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Brand Text -->
+  <text x="58" y="26" fill="#0F2942" font-family="sans-serif" font-weight="800" font-size="18">CM KAMAL YOJNA</text>
+  <text x="58" y="43" fill="#FF6B00" font-family="sans-serif" font-weight="600" font-size="12">जन-कल्याण सूचना एवं ब्लॉग पोर्टल</text>
+</svg>

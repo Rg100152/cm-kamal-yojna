@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cm-kamal-yojna.freebuff.app/sitemap.xml
