@@ -1,5 +1,7 @@
 # 🌸 CM Kamal Yojna Portal & Blog
 
+> 🌐 **Live Site:** https://rg100152.github.io/cm-kamal-yojna/
+
 <p align="center">
   <img src="assets/logo.png" alt="CM Kamal Yojna Logo" width="220"/>
 </p>
